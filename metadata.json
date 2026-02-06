@@ -1,0 +1,7 @@
+{
+  "name": "AnimHistory - Sejarah Evolusi Hewan",
+  "description": "Sebuah aplikasi web interaktif yang menjelajahi sejarah hewan dari zaman prasejarah hingga era modern dengan visualisasi mendalam dan bantuan AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
